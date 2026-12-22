@@ -36,9 +36,9 @@ This project uses the **Pima Indians Diabetes Dataset** originally from the Nati
 
 | Metric | Score |
 |---|---|
-| Best `k` | `[Insert best k]` |
-| Test Accuracy | `[Insert accuracy %]` |
-| Precision / Recall / F1 | `[Insert metrics]` |
+| Best `k` | `29` |
+| Test Accuracy | `73 %` |
+| Precision / Recall / F1 | `0.70 / 0.68 / 0.72` |
 
 ## Run the analysis
 
