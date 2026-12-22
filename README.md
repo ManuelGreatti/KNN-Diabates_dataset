@@ -40,7 +40,7 @@ This project uses the **Pima Indians Diabetes Dataset** originally from the Nati
 | Test Accuracy | `[Insert accuracy %]` |
 | Precision / Recall / F1 | `[Insert metrics]` |
 
-## Getting Started
+## Run the analysis
 
 ### Option 1: Run in Google Colab
 Click the **Open in Colab** badge at the top of `pima_diabetes_knn.ipynb` and upload `pima-indians-diabetes.csv` to the Colab session files.
