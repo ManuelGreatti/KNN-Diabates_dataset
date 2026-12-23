@@ -22,7 +22,7 @@ This project uses the **Pima Indians Diabetes Dataset** originally from the Nati
 | `Diabetes_Pedigree_Function` | `float64` | Diabetes pedigree function |
 | `Age` | `int64` | Age (years) |
 
-## Workflow
+## Pipeline
 
 1. **Problem Definition & Data Loading:** Load the headerless CSV with explicit column names.
 2. **Exploratory Data Analysis (EDA):** Inspect summary statistics, class balance (~65/35 split), feature distributions (histograms), and class separability (seaborn pairplots).
