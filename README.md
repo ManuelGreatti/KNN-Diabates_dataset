@@ -1,9 +1,6 @@
 # KNN-Diabates_dataset
-Predict whether or not, based on their medical records, a patient will have an onset of diabates within the next 5 years. Elaborated on the Pima Indians Diabetes dataset using K-Nearest Neighbors (KNN).
 
-# Pima Indians Diabetes Classification (KNN)
-
-A supervised machine learning project that predicts whether a patient will experience the onset of diabetes within five years based on diagnostic medical measurements, using the **K-Nearest Neighbors (KNN)** algorithm.
+A supervised machine learning project that predicts  whether or not, based on their medical records, a patient will have an onset of diabates within the next 5 years. Elaborated on the Pima Indians Diabetes dataset using K-Nearest Neighbors (KNN).
 
 ## Dataset
 
